@@ -8,9 +8,7 @@ Saya developer yang **terus berkembang** dan **bekerja bareng AI agent** setiap 
 Agent saya pakai untuk membangun, menguji, dan merilis lebih cepat. Fondasinya tetap saya pelajari sendiri, supaya saya paham apa yang saya bikin.
 
 ```diff
-+ belajar hal baru tiap minggu
-+ AI agent sebagai rekan kerja, bukan jalan pintas
-+ bikin yang lucu, tapi jalan beneran
++ ngga ada yang hebat dimata sang maha pencipta
 ```
 
 <p align="center">
