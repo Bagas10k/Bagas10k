@@ -2,11 +2,6 @@
   <img src="./assets/banner.svg" alt="Bagas Saputra" width="100%">
 </p>
 
-### 👋 Halo, saya Bagas
-
-Saya developer yang **terus berkembang** dan **bekerja bareng AI agent** setiap hari.
-Agent saya pakai untuk membangun, menguji, dan merilis lebih cepat. Fondasinya tetap saya pelajari sendiri, supaya saya paham apa yang saya bikin.
-
 ```diff
 + ngga ada yang hebat dimata sang maha pencipta
 ```
