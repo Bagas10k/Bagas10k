@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Bagas Saputra — blueprint banner with a cute engineer robot">
+  <defs>
+    <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#173a63" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#g1)"/>
+      <path d="M100 0H0V100" fill="none" stroke="#1f4b7d" stroke-width="1"/>
+    </pattern>
+    <marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1L9 5L0 9z" fill="#7cc4ff"/>
+    </marker>
+    <clipPath id="type">
+      <rect x="64" y="226" height="30" width="0">
+        <animate attributeName="width" values="0;400;400;0" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .mono{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .ln{stroke:#7cc4ff;fill:none;stroke-width:1.4}
+      .dim{stroke:#7cc4ff;stroke-width:1;fill:none;stroke-dasharray:4 3}
+      .blink{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .eye{animation:eye 4s infinite;transform-origin:center;transform-box:fill-box}
+      @keyframes eye{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+      .bob{animation:bob 3s ease-in-out infinite}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      .bulb{animation:bulb 1.6s ease-in-out infinite}
+      @keyframes bulb{0%,100%{fill:#ff8fb1;opacity:1}50%{fill:#ffd166;opacity:.6}}
+      .bar{animation:bar 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+      @keyframes bar{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+      .scan{animation:scan 6s linear infinite}
+      @keyframes scan{from{transform:translateX(-40px)}to{transform:translateX(1240px)}}
+    </style>
+  </defs>
+
+  <!-- sheet -->
+  <rect width="1200" height="420" fill="#0b1d33"/>
+  <rect width="1200" height="420" fill="url(#g2)"/>
+  <rect class="scan" x="0" y="0" width="2" height="420" fill="#7cc4ff" opacity=".18"/>
+  <rect x="14" y="14" width="1172" height="392" fill="none" stroke="#7cc4ff" stroke-width="2"/>
+  <rect x="22" y="22" width="1156" height="376" fill="none" stroke="#7cc4ff" stroke-width=".6"/>
+  <!-- registration ticks -->
+  <g stroke="#7cc4ff" stroke-width="1">
+    <path d="M300 14v10M600 14v10M900 14v10M300 406v-10M600 406v-10M900 406v-10M14 210h10M1186 210h-10"/>
+  </g>
+  <g class="mono" fill="#4f86bd" font-size="10">
+    <text x="296" y="36">B</text><text x="596" y="36">C</text><text x="896" y="36">D</text><text x="150" y="36">A</text>
+  </g>
+
+  <!-- left: title -->
+  <g class="mono">
+    <text x="64" y="84" fill="#7cc4ff" font-size="14" letter-spacing="2">// DRAWING NO. BGS-10K · REV 2026.12 · STATUS: LEVEL UP</text>
+    <text x="62" y="150" fill="#e8f3ff" font-size="58" font-weight="800" letter-spacing="1">Bagas Saputra</text>
+    <text x="64" y="188" fill="#9cc9f2" font-size="16">terus berkembang · ngoding bareng AI agent</text>
+
+    <!-- terminal line -->
+    <rect x="52" y="214" width="520" height="52" rx="8" fill="#071528" stroke="#2a5a8f"/>
+    <circle cx="66" cy="226" r="3" fill="#ff8fb1"/><circle cx="76" cy="226" r="3" fill="#ffd166"/><circle cx="86" cy="226" r="3" fill="#7be0ad"/>
+    <text x="64" y="250" fill="#7be0ad" font-size="16" clip-path="url(#type)">bagas@sumsel:~$ <tspan fill="#e8f3ff">agent run --belajar-terus</tspan></text>
+    <rect class="blink" x="64" y="237" width="9" height="17" fill="#e8f3ff"><animate attributeName="x" values="64;460;460;64" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- title block table -->
+  <g class="mono" font-size="11">
+    <rect x="52" y="300" width="520" height="78" fill="#0b1d33" stroke="#7cc4ff"/>
+    <path class="ln" d="M52 326h520M52 352h520M182 300v78M312 300v78M442 300v78" stroke-width="1"/>
+    <g fill="#4f86bd">
+      <text x="60" y="317">DRAWN BY</text><text x="190" y="317">CHECKED</text><text x="320" y="317">SCALE</text><text x="450" y="317">SHEET</text>
+      <text x="60" y="369">LOCATION</text><text x="190" y="369">FUEL</text><text x="320" y="369">MOTTO</text>
+    </g>
+    <g fill="#e8f3ff" font-size="13">
+      <text x="60" y="344">Bagas10k</text><text x="190" y="344">tests ✓</text><text x="320" y="344">1 : 1</text><text x="450" y="344">01 / 01</text>
+    </g>
+    <g fill="#ffd166" font-size="11">
+      <text x="122" y="369">ID-SS</text><text x="226" y="369">kopi ☕</text><text x="362" y="369">belajar terus ∞</text>
+    </g>
+  </g>
+
+  <!-- right: robot (centre ~ x 900) -->
+  <g transform="translate(0,6)">
+    <!-- dimension lines (static) -->
+    <path class="dim" d="M790 100V340M1010 100V340"/>
+    <path d="M790 362H1010" stroke="#7cc4ff" stroke-width="1" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <rect x="864" y="353" width="72" height="18" fill="#0b1d33"/>
+    <text class="mono" x="900" y="366" fill="#7cc4ff" font-size="12" text-anchor="middle">220 px</text>
+    <path class="dim" d="M1030 74H1080M1030 300H1080"/>
+    <path d="M1066 74V300" stroke="#7cc4ff" stroke-width="1" marker-start="url(#arw)" marker-end="url(#arw)"/>
+    <text class="mono" x="1080" y="192" fill="#7cc4ff" font-size="12" transform="rotate(90 1080 192)" text-anchor="middle">h = 100% lucu</text>
+
+    <g class="bob">
+      <!-- hard hat -->
+      <path d="M836 128a64 50 0 0 1 128 0z" fill="#ffd166" stroke="#0b1d33" stroke-width="3"/>
+      <rect x="822" y="124" width="156" height="12" rx="6" fill="#ffc23d" stroke="#0b1d33" stroke-width="3"/>
+      <rect x="892" y="88" width="16" height="36" rx="4" fill="#ffc23d"/>
+      <!-- antenna -->
+      <path d="M900 90V64" stroke="#cfe6ff" stroke-width="4" stroke-linecap="round"/>
+      <circle class="bulb" cx="900" cy="58" r="9" stroke="#0b1d33" stroke-width="2"/>
+      <!-- head -->
+      <rect x="826" y="134" width="148" height="110" rx="30" fill="#e8f3ff" stroke="#0b1d33" stroke-width="3"/>
+      <rect x="844" y="152" width="112" height="74" rx="18" fill="#0f2a4a"/>
+      <!-- eyes -->
+      <g class="eye"><rect x="868" y="172" width="16" height="22" rx="8" fill="#7be0ad"/></g>
+      <g class="eye"><rect x="916" y="172" width="16" height="22" rx="8" fill="#7be0ad"/></g>
+      <path d="M890 206q10 9 20 0" stroke="#7be0ad" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="856" cy="210" rx="9" ry="5" fill="#ff8fb1" opacity=".85"/>
+      <ellipse cx="944" cy="210" rx="9" ry="5" fill="#ff8fb1" opacity=".85"/>
+      <!-- ears / bolts -->
+      <rect x="814" y="172" width="12" height="34" rx="5" fill="#9cc9f2" stroke="#0b1d33" stroke-width="3"/>
+      <rect x="974" y="172" width="12" height="34" rx="5" fill="#9cc9f2" stroke="#0b1d33" stroke-width="3"/>
+      <!-- body -->
+      <rect x="848" y="250" width="104" height="70" rx="18" fill="#cfe6ff" stroke="#0b1d33" stroke-width="3"/>
+      <rect x="866" y="264" width="68" height="40" rx="8" fill="#0f2a4a"/>
+      <g fill="#7cc4ff">
+        <rect class="bar" x="874" y="272" width="8" height="26" rx="2"/>
+        <rect class="bar" x="888" y="272" width="8" height="26" rx="2" style="animation-delay:.2s"/>
+        <rect class="bar" x="902" y="272" width="8" height="26" rx="2" style="animation-delay:.4s" fill="#ff8fb1"/>
+        <rect class="bar" x="916" y="272" width="8" height="26" rx="2" style="animation-delay:.6s"/>
+      </g>
+      <!-- arms -->
+      <path d="M848 270q-28 6-34 30" stroke="#cfe6ff" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M952 270q30 -4 40 -30" stroke="#cfe6ff" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <!-- wrench -->
+      <g transform="rotate(-35 996 230)">
+        <rect x="992" y="206" width="8" height="40" rx="3" fill="#9cc9f2"/>
+        <path d="M986 206a10 10 0 1 1 20 0h-6v-6h-8v6z" fill="#9cc9f2"/>
+      </g>
+    </g>
+
+    <!-- callouts -->
+    <g class="mono" font-size="11" fill="#9cc9f2">
+      <path class="ln" d="M909 56L960 52H1010" stroke-width="1"/>
+      <circle cx="1018" cy="52" r="8" fill="none" stroke="#7cc4ff"/><text x="1015" y="56" fill="#7cc4ff">1</text>
+      <text x="1030" y="56">antena: online</text>
+      <path class="ln" d="M847 212L760 196H700" stroke-width="1"/>
+      <circle cx="692" cy="196" r="8" fill="none" stroke="#7cc4ff"/><text x="689" y="200" fill="#7cc4ff">2</text>
+      <text x="610" y="182">pipi: blush</text><text x="610" y="198">tol ±0.0</text>
+      <path class="ln" d="M870 296L760 300H700" stroke-width="1"/>
+      <circle cx="692" cy="300" r="8" fill="none" stroke="#7cc4ff"/><text x="689" y="304" fill="#7cc4ff">3</text>
+      <text x="610" y="296">CPU: vibes</text><text x="610" y="312">load 0.42</text>
+    </g>
+  </g>
+</svg>
